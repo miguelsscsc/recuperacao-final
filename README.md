@@ -41,3 +41,12 @@ Exemplo de corpo para cadastro:
   "nome": "Estudar React"
 }
 ```
+
+## Requisitos atendidos
+
+- Insercao de dados no banco (CREATE): formulario React envia `POST /api/tarefas`, e o back-end salva a tarefa no SQLite.
+- Consulta de dados (READ): a tela React carrega as tarefas usando `GET /api/tarefas`.
+- Integracao entre front-end e back-end: o front-end consome a API Express usando `fetch`.
+- Estrutura basica organizada:
+  - `client/`: aplicacao React
+  - `server/`: API Node.js + Express e configuracao do banco SQLite
